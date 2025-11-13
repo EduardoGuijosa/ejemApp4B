@@ -86,12 +86,7 @@ Row (modifier = Modifier.padding(all = 20.dp)){//Padding separa los componentes 
 //Y solo se puede con funciones que no reciban parametros
 //El preview no se ejecuta en el telefono o el codigo principal como tal
 //Esto del light mode no hace nada ahprita, ya q el cambio de color lo hace autom. el cel dependiendo del modo que tienes
-@Preview(name = "Light Mode")
-@Preview(
-    uiMode = Configuration.UI_MODE_NIGHT_YES,
-    showBackground = true,
-    name = "Dark Mode"
-)
+
 @Composable
 fun PreviewMessageCard() {
     EjemApp4BTheme {
@@ -102,6 +97,16 @@ fun PreviewMessageCard() {
         }
     }
 }
+
+/*
+@Preview(name = "Light Mode")
+@Preview(
+    uiMode = Configuration.UI_MODE_NIGHT_YES,
+    showBackground = true,
+    name = "Dark Mode"
+)
+
+ */
 
     @Preview()
     @Composable
